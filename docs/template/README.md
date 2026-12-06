@@ -1,12 +1,10 @@
-[![Download the latest release](docs/img/download-button.png)](https://github.com/peter88213/nv_snapshots/raw/main/dist/nv_snapshots_v$Version.pyz)
-[![Changelog](docs/img/changelog-button.png)](docs/changelog.md)
-[![News/Feedback](docs/img/news-button.png)](https://github.com/peter88213/novelibre/discussions)
-[![Online help](docs/img/help-button.png)](https://peter88213.github.io/nvhelp-en/nv_snapshots/)
+[Home](https://peter88213.github.io/novelibre-en/) > nv_snapshots plugin
+
+---
 
 
-# ![S](icons/snapshot.png) nv_snapshots
 
-The [novelibre](https://github.com/peter88213/novelibre/) Python program helps authors organize novels.  
+The [novelibre](https://peter88213.github.io/novelibre-en/) Python program helps authors organize novels.  
 
 The *nv_snapshots* plugin provides a lightweight version control for *novelibre* projects. 
 
@@ -24,7 +22,7 @@ A snapshot is a compressed, titled, and commented version of a *.novx* file.
 
 ## Requirements
 
-- [novelibre](https://github.com/peter88213/novelibre/) version $ApiVersion+
+- [novelibre](https://peter88213.github.io/novelibre-en/) version $ApiVersion+
 
 ## Download and install
 
@@ -35,7 +33,8 @@ Download the latest release [nv_snapshots_v$Version.pyz](https://github.com/pete
 - Launch *nv_snapshots_v$Version.pyz* by double-clicking (Windows desktop),
 - or execute `python nv_snapshots_v$Version.pyz` (Windows), resp. `python3 nv_snapshots_v$Version.pyz` (Linux) on the command line.
 
-> [!IMPORTANT]
+> **Important**
+>
 > Many web browsers recognize the download as an executable file and offer to open it immediately. 
 > This starts the installation under Windows.
 > 
